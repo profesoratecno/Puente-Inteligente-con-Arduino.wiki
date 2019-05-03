@@ -9,3 +9,14 @@
 |  1. | [DISEÑO](https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/wiki/1.-DISE%C3%91O)    |
 |  2. | [CÓDIGO CON MBLOCK](https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/wiki/2.-C%C3%93DIGO-CON-MBLOCK)
 |  3. | []()
+
+<img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/Dibujo_SketchUp2015/DibujoPuente.jpg" width="250" align="center">
+
+
+<img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/Dibujo_SketchUp2015/DibujoPuente2.jpg" width="250" align="center">
+
+<img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/FreeCAD-Puente-Inteligente/Polea.jpg" width="200" align="center">
+
+<img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/FreeCAD-Puente-Inteligente/rodillo.jpg" width="200" align="center">
+
+<img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/FreeCAD-Puente-Inteligente/escuadra.jpg" width="200" align="center">
