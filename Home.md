@@ -15,9 +15,9 @@
 
 <img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/Dibujo_SketchUp2015/DibujoPuente2.jpg" width="250" align="center">
 
-<img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/FreeCAD-Puente-Inteligente/Polea.jpg" width="200" align="center">
-
 <img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/Circuito%20TinkerCAD/circuito_Puente.jpg" width="200" align="center">
+
+<img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/FreeCAD-Puente-Inteligente/Polea.jpg" width="200" align="center">
 
 <img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/FreeCAD-Puente-Inteligente/rodillo.jpg" width="200" align="center">
 
