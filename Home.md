@@ -23,4 +23,4 @@
 
 <img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/FreeCAD-Puente-Inteligente/escuadra.jpg" width="200" align="center">
 
-<img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/Codigo%20mBlock/codigo_Puente.jpg" width="200" align="center">
+<img src="https://github.com/profesoratecno/Puente-Inteligente-con-Arduino/blob/master/Codigo%20mBlock/codigo_Puente.jpg" width="300" align="center">
